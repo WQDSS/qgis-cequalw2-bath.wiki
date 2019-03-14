@@ -1,5 +1,3 @@
-Welcome to the qgis-cequalw2-bath wiki!
-
 # Creating a bathimetry file for CE-QUAL-W2 in QGIS using the CE-QUAL-W2_Bathimetry plugin
 
 ## Prerequisites:
@@ -16,11 +14,11 @@ See appendix for a suggested way to generate the two last layers
 
 ## Executing the plugin: 
 After installing the plugin, you can find it under plugins in CE-QUAL-W2 Bathymetry. 
-    • Delta Z  is the vertical layer thickness for the model. 
-    • Polygon layer name is the name of the layer described in “3”.
-    • Line layer name is the name of the layer described in “2”.
-    • DEM layer name is the name of the layer described in “1”
-    • Output CSV file is the full path and name for the generated bathymetry CSV file. For example "C:/some folder/some folder/file.csv"
+* Delta Z  is the vertical layer thickness for the model. 
+* Polygon layer name is the name of the layer described in “3”.
+* Line layer name is the name of the layer described in “2”.
+* DEM layer name is the name of the layer described in “1”
+* Output CSV file is the full path and name for the generated bathymetry CSV file. For example "C:/some folder/some folder/file.csv"
 
 Then press OK. 
 
