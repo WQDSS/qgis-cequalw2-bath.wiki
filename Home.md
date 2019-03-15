@@ -36,6 +36,7 @@ As a first step you should split it up according to the desired segment length. 
 The above example was split every 50 meters: 
 
 ![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/2.png)
+
 _Parameters to enter_
 
 The created layer will be called “Split by length”. Now wen need to transform it’s geometry. From the Processing Toolbox we need to run “Convert geometry type”. Convert “Split by length” to “Multilinestrings”. A layer called “Converted” will appear. 
@@ -49,37 +50,37 @@ You delete the last split as it will probably be in a different length. This mea
 
 In the properties source fields add “SEGMENT”, “ELWS”, and “FRIC” in the types shown below.
 
-![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/4.png)
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/4.png) 
 _Needed fields_
 
 For each segment add the appropriate values (ELWS and FRIC can stay empty, but the field must exist) 
 
 In the layer properties, you can show the labels and check your work.
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/5.png)
 
 Now we finished creating the line layer and you have something like this:
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/6.png)
 
 Next we will work on creating the polygon layer. 
 
 Create a new polygon layer with a single field called “SEGMENT”.
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/7.png)
 
 Draw a polygon around the water body and in the layer properties → Symbology → change the Opacity to a low number so you can still see the DEM below. 
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/8.png)
 
 Create another line layer and and cross the polygon in each segment border such that the line is crossing the segments in your desired angle. You can have more then one line but it is more work later on.
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/9.png)
 
-Use the “Digitizing tools” plugin to cut the polygon by the line  IMG
+Use the “Digitizing tools” plugin to cut the polygon by the line  ![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/10.png)
 
 Update the correct segment number in the SEGMENT field of the polygon layer for each of the segments.
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/11.png)
 
 Now you are ready to run the plugin.
