@@ -28,7 +28,8 @@ Prerequisites: GRASS GIS tools are installed as well with QGIS.  Digitizing tool
 You should have a layer of a single line for each branch of the water body. 
 This can be retrieved in many ways, either manually or by using an automatic GIS tool to extract the line or by using an existing layer and cleaning up the part that are not needed. 
 
-IMG
+file:///home/yoav/Pictures/1.png
+
 
 As a first step you should split it up according to the desired segment length. For this the easiest is to use GRASS “v.split” tool from the processing toolbox (Processing → Toolbox). 
 
