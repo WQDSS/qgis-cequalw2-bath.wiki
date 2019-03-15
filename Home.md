@@ -35,19 +35,22 @@ As a first step you should split it up according to the desired segment length. 
 
 The above example was split every 50 meters: 
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/2.png)
+_Parameters to enter_
 
 The created layer will be called “Split by length”. Now wen need to transform it’s geometry. From the Processing Toolbox we need to run “Convert geometry type”. Convert “Split by length” to “Multilinestrings”. A layer called “Converted” will appear. 
 
 In order to see the different segments change the Symbology in the layer properties. 
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/3.png)
+_Setup to show segments (unchecked repeat arrow)_
 
 You delete the last split as it will probably be in a different length. This means the digitization of side branches need to be from main branch and up. Or use the “Flip line tool” from the “Digitizing tools” plugin
 
 In the properties source fields add “SEGMENT”, “ELWS”, and “FRIC” in the types shown below.
 
-IMG
+![](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/wiki_images/4.png)
+_Needed fields_
 
 For each segment add the appropriate values (ELWS and FRIC can stay empty, but the field must exist) 
 
