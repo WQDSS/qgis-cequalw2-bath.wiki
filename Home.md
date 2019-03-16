@@ -26,7 +26,7 @@ Then press OK.
 Prerequisites: GRASS GIS tools are installed as well with QGIS.  Digitizing tools plugin is also installed. 
 
 Here is an example video: 
-
+<video src="wiki/images/plugin_instructions.mp4" width="320" height="200" controls preload></video>
 ![Video](wiki/images/plugin_instructions.mp4)
 
 You should have a layer of a single line for each branch of the water body. 
