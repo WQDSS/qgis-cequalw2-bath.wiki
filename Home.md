@@ -25,6 +25,8 @@ Then press OK.
 ## Appendix: Creating the vector layers:
 Prerequisites: GRASS GIS tools are installed as well with QGIS.  Digitizing tools plugin is also installed. 
 
+Here is an example video: ![Video](wiki/images/plugin_instructions.mp4)
+
 You should have a layer of a single line for each branch of the water body. 
 This can be retrieved in many ways, either manually or by using an automatic GIS tool to extract the line or by using an existing layer and cleaning up the part that are not needed. 
 
