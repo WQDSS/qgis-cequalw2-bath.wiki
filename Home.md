@@ -13,6 +13,9 @@ This plugin uses a function that was only introduced in QGIS 3.2. An earlier ver
 See appendix for a suggested way to generate the two last layers
 
 ## Executing the plugin: 
+
+You can download the plugin zip file [here](https://github.com/WQDSS/qgis-cequalw2-bath/blob/master/create_bathymetry.zip)
+
 After installing the plugin, you can find it under plugins in CE-QUAL-W2 Bathymetry. 
 * Delta Z  is the vertical layer thickness for the model. 
 * Polygon layer name is the name of the layer described in “3”.
