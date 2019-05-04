@@ -4,7 +4,7 @@
 1. A raster DEM layer
 2. A vector line layer of all the segments in the water body. The following attributes need to be in each feature in the layer: “SEGMENT”, “ELWS”, and “FRIC”. SEGMENT must have values. The other two attributes have to be there but can remain with no value if you prefer to update the CSV file manually after it was created.
 The geometry type must be “multilinestrings”. 
-3. A vector polygon layer of all the segments in the water body. There is only one acceptable attribute  “SEGMENT” which have to be populated. No additional attributes are allowed.
+3. A vector polygon layer of all the segments in the water body. It must have a “SEGMENT” attribute which have to be populated. 
 
 All layers and project need to be in the same CRS that supports metric calculation.
 
