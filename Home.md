@@ -25,6 +25,10 @@ After installing the plugin, you can find it under plugins in CE-QUAL-W2 Bathyme
 
 Then press OK. 
 
+## Limitations:
+On large data sets the processing time is long, leaving the QGIS program unresponsive. You can either wait for the processing to finish or divide the data to smaller parts (less segments in each run). The second option will force you to manually merge the different created files. 
+
+
 ## Appendix: Creating the vector layers:
 Prerequisites: GRASS GIS tools are installed as well with QGIS.  Digitizing tools plugin is also installed. 
 
