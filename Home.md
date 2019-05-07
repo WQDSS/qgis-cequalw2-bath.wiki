@@ -14,7 +14,7 @@ See appendix for a suggested way to generate the two last layers
 
 ## Executing the plugin: 
 
-You can download the plugin zip file [here](https://drive.google.com/open?id=1I8lEzoC89nxRSLW4sZdNzfqS5nvMMJmizip)
+You can download the plugin zip file [here](https://drive.google.com/open?id=1I8lEzoC89nxRSLW4sZdNzfqS5nvMMJmi)
 
 After installing the plugin, you can find it under plugins in CE-QUAL-W2 Bathymetry. 
 * Delta Z  is the vertical layer thickness for the model. 
