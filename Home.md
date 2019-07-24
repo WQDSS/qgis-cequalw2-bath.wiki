@@ -1,7 +1,7 @@
 # Creating a bathimetry file for CE-QUAL-W2 in QGIS using the CE-QUAL-W2_Bathimetry plugin
 
 ## Prerequisites:
-1. A raster DEM layer (preferably with no more the two numbers after the decimal point)
+1. A raster DEM layer (preferably with no more then two numbers after the decimal point)
 2. A vector line layer of all the segments in the water body. The following attributes need to be in each feature in the layer: “SEGMENT”, “ELWS”, and “FRIC”. SEGMENT must have values. The other two attributes have to be there but can remain with no value if you prefer to update the CSV file manually after it was created.
 The geometry type must be “multilinestrings”. 
 3. A vector polygon layer of all the segments in the water body. It must have a “SEGMENT” attribute which have to be populated. 
